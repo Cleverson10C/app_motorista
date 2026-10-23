@@ -180,8 +180,9 @@ def exportar_estatisticas():
     stats = calcular_estatisticas_detalhadas(corridas)
 
     csv_buffer = io.StringIO(newline='')
-    writer = csv.writer(csv_buffer, delimiter=';', lineterminator='\n')
-    writer.writerow(['sep=;'])  # Ajuda o Excel a interpretar delimitador corretamente.
+    # A diretiva do Excel precisa ficar sem aspas e fora do writer CSV.
+    csv_buffer.write('sep=;\r\n')
+    writer = csv.writer(csv_buffer, delimiter=';', lineterminator='\r\n')
     writer.writerow(['Relatório App Motoristas'])
     writer.writerow(['Usuário', current_user.email])
     writer.writerow(['Período', periodo])
@@ -208,11 +209,12 @@ def exportar_estatisticas():
         ])
 
     filename = f"relatorio_{current_user.id}_{datetime.utcnow().strftime('%Y%m%d_%H%M%S')}.csv"
-    csv_content = '\ufeff' + csv_buffer.getvalue()  # BOM UTF-8 para evitar problemas de acentuação no Excel.
+    # UTF-16 com BOM é reconhecido pelo Excel em diferentes configurações regionais do Windows.
+    csv_content = csv_buffer.getvalue().encode('utf-16')
     return Response(
         csv_content,
-        mimetype='text/csv; charset=utf-8',
-        headers={'Content-Disposition': f'attachment; filename={filename}'}
+        content_type='text/csv; charset=utf-16',
+        headers={'Content-Disposition': f'attachment; filename="{filename}"'}
     )
 
 
