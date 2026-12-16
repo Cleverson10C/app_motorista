@@ -1,8 +1,16 @@
-# App Motoristas
+# 🚗 App Motoristas
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-22272E?style=for-the-badge&logo=flask&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A52A2A?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Chart.js](https://img.shields.io/badge/Chart.js-A93059?style=for-the-badge&logo=chartdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+## 📋 Sobre o projeto
 
 Sistema web para motoristas de aplicativo gerenciarem corridas, receita e assinatura.
 
-## Funcionalidades
+## ✨ Funcionalidades
 
 - Autenticação de usuários (cadastro, login, logout e recuperação de senha em modo demo)
 - CRUD completo de corridas com cálculo automático de receita líquida
@@ -11,7 +19,7 @@ Sistema web para motoristas de aplicativo gerenciarem corridas, receita e assina
 - Pagamento via PIX com Asaas (e fallback de simulação)
 - Exportação de relatório CSV (por nível de plano)
 
-## Stack
+## 🛠️ Tecnologias
 
 - Python + Flask
 - SQLAlchemy + Flask-Migrate
@@ -19,14 +27,14 @@ Sistema web para motoristas de aplicativo gerenciarem corridas, receita e assina
 - Bootstrap + Chart.js
 - SQLite (desenvolvimento) / PostgreSQL (produção, via `psycopg`)
 
-## Requisitos
+## 📦 Requisitos
 
 - Python `3.13` (compatível)
 - `pip`
 
 Observação: as dependências já foram atualizadas para compatibilidade com Python 3.13.
 
-## Como rodar localmente
+## 🚀 Como executar
 
 1. Criar e ativar ambiente virtual:
 
@@ -60,7 +68,7 @@ python web/app.py
 
 App disponível em `http://localhost:5000`.
 
-## Estrutura
+## 🗂️ Estrutura do projeto
 
 ```text
 web/
@@ -72,9 +80,17 @@ web/
   static/
 ```
 
-## Segurança
+## 🔐 Segurança
 
 - Senhas com hash (Werkzeug)
 - Controle de sessão com Flask-Login
 - Variáveis sensíveis via `.env`
 - `.gitignore` preparado para evitar versionamento de segredos e banco local
+
+## 👨‍💻 Desenvolvedor
+
+**Cleverson dos Passos**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Cleverson10C-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cleverson10C)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-www.cleversondev.com.br-0F766E?style=for-the-badge)](https://www.cleversondev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cleverson%20dos%20Passos-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/cleverson-dos-passos/)
