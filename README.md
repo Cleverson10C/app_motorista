@@ -1,5 +1,10 @@
 # 🚗 App Motoristas
 
+<p align="center">
+  <a href="docs/images/motoristas.webp"><img src="docs/images/motoristas.webp" alt="Tela do App Motoristas com resumo de ganhos e corridas" width="47%"></a>
+  <a href="docs/images/motoristas-corridas.webp"><img src="docs/images/motoristas-corridas.webp" alt="Histórico de corridas do App Motoristas" width="47%"></a>
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-22272E?style=for-the-badge&logo=flask&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-A52A2A?style=for-the-badge&logo=sqlalchemy&logoColor=white)
