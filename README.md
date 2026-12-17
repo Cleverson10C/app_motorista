@@ -13,7 +13,16 @@
 
 ## 📋 Sobre o projeto
 
-Sistema web para motoristas de aplicativo gerenciarem corridas, receita e assinatura.
+O **App Motoristas** é um sistema web para quem dirige por aplicativos e precisa reunir corridas de várias plataformas para entender quanto realmente recebeu após os gastos.
+
+### Como funciona na prática
+
+1. Registre as corridas e seus custos. Os lançamentos podem ser consultados e editados no histórico, e o sistema calcula a receita líquida a partir dos valores informados.
+2. O painel apresenta métricas e gráficos por período e plataforma. O histórico disponível e a exportação em CSV variam conforme o plano.
+
+### Como o projeto é construído
+
+O Flask serve a aplicação, o SQLAlchemy gerencia os dados e o Chart.js exibe os gráficos. Os planos usam cobrança Pix via Asaas, com modo de simulação para demonstração.
 
 ## ✨ Funcionalidades
 
