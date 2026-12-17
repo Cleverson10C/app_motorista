@@ -85,13 +85,23 @@ App disponível em `http://localhost:5000`.
 ## 🗂️ Estrutura do projeto
 
 ```text
-web/
-  app.py
-  config.py
-  models.py
-  blueprints/
-  templates/
-  static/
+app_motorista/
+├── .env.example             # Modelo das variáveis de ambiente
+├── requirements.txt         # Dependências do sistema web
+├── web/                     # Código da aplicação Flask
+│   ├── app.py               # Inicialização do aplicativo e registro dos módulos
+│   ├── config.py            # Configurações de ambiente, banco e pagamento
+│   ├── models.py            # Modelos de usuários, corridas e assinaturas
+│   ├── blueprints/          # Módulos de rotas da aplicação
+│   │   ├── auth.py          # Cadastro, login e recuperação de senha
+│   │   ├── corridas.py      # Cadastro de corridas e cálculo dos custos
+│   │   ├── dashboard.py     # Indicadores, filtros e exportação
+│   │   └── subscription.py  # Planos, cobranças Pix e gerenciamento de assinatura
+│   ├── templates/           # Páginas da aplicação renderizadas pelo Flask
+│   └── static/              # Estilos e scripts executados no navegador
+├── docs/                    # Arquivos de apoio à documentação
+│   └── images/              # Capturas do painel e do histórico de corridas
+└── README.md                # Documentação do projeto
 ```
 
 ## 🔐 Segurança
